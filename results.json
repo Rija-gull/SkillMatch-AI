@@ -1,0 +1,218 @@
+{
+  "generated_from_actual_training": true,
+  "seed": 42,
+  "selection_metric": "validation_f1_macro",
+  "best_model": "TF-IDF + SVM",
+  "labels": [
+    "No Fit",
+    "Potential Fit",
+    "Good Fit"
+  ],
+  "dataset": {
+    "source": "cnamuangtoun/resume-job-description-fit",
+    "source_url": "https://huggingface.co/datasets/cnamuangtoun/resume-job-description-fit",
+    "license": "Not declared on dataset page (checked 2026-11-29)",
+    "provided_rows": 8000,
+    "usable_rows": 7993,
+    "unique_resumes": 643,
+    "unique_job_descriptions": 351,
+    "provided_resume_overlap": 476,
+    "provided_pair_overlap": 0,
+    "split_strategy": "GroupShuffleSplit by cleaned resume SHA-1; 68/16/16 approximate",
+    "split_rows": {
+      "train": 5493,
+      "validation": 1203,
+      "test": 1297
+    }
+  },
+  "approaches": {
+    "TF-IDF + cosine similarity": {
+      "validation": {
+        "accuracy": 0.4929343308395677,
+        "precision_macro": 0.45571069567633676,
+        "recall_macro": 0.42918298632584345,
+        "f1_macro": 0.4247700356635611
+      },
+      "test": {
+        "accuracy": 0.41326137239784116,
+        "precision_macro": 0.3763283777882318,
+        "recall_macro": 0.3724240671055233,
+        "f1_macro": 0.36785752619666895
+      }
+    },
+    "TF-IDF + logistic regression": {
+      "validation": {
+        "accuracy": 0.6500415627597672,
+        "precision_macro": 0.6419078431009017,
+        "recall_macro": 0.673270116127259,
+        "f1_macro": 0.6494036858403888
+      },
+      "test": {
+        "accuracy": 0.6723207401696222,
+        "precision_macro": 0.6720342648921277,
+        "recall_macro": 0.6990478204642027,
+        "f1_macro": 0.6750110900951293
+      }
+    },
+    "TF-IDF + SVM": {
+      "validation": {
+        "accuracy": 0.6783042394014963,
+        "precision_macro": 0.6643755590314783,
+        "recall_macro": 0.671302595112119,
+        "f1_macro": 0.6670573434692809
+      },
+      "test": {
+        "accuracy": 0.674633770239013,
+        "precision_macro": 0.6710012250539336,
+        "recall_macro": 0.6812345841071665,
+        "f1_macro": 0.674445057905262
+      }
+    },
+    "TF-IDF + random forest": {
+      "validation": {
+        "accuracy": 0.6699916874480466,
+        "precision_macro": 0.6584712898595846,
+        "recall_macro": 0.6652465700084748,
+        "f1_macro": 0.6560663408336017
+      },
+      "test": {
+        "accuracy": 0.6630686198920586,
+        "precision_macro": 0.6627715179567462,
+        "recall_macro": 0.6683467356391133,
+        "f1_macro": 0.6623123201038162
+      }
+    },
+    "MiniLM + logistic regression": {
+      "validation": {
+        "accuracy": 0.5469659185369908,
+        "precision_macro": 0.5393456023906883,
+        "recall_macro": 0.5579926246592913,
+        "f1_macro": 0.5387141635594541
+      },
+      "test": {
+        "accuracy": 0.5412490362374711,
+        "precision_macro": 0.5459015883984213,
+        "recall_macro": 0.5596406658693348,
+        "f1_macro": 0.5410768678779042
+      }
+    },
+    "MiniLM + cosine similarity": {
+      "validation": {
+        "accuracy": 0.5195344970906068,
+        "precision_macro": 0.46971618006238547,
+        "recall_macro": 0.44685860876337063,
+        "f1_macro": 0.4466867725208849
+      },
+      "test": {
+        "accuracy": 0.4271395528141866,
+        "precision_macro": 0.3820404994500873,
+        "recall_macro": 0.37621244680402816,
+        "f1_macro": 0.3688982869921556
+      }
+    }
+  },
+  "confusion_matrices": {
+    "TF-IDF + cosine similarity": [
+      [
+        354,
+        167,
+        65
+      ],
+      [
+        162,
+        107,
+        82
+      ],
+      [
+        169,
+        116,
+        75
+      ]
+    ],
+    "TF-IDF + logistic regression": [
+      [
+        320,
+        140,
+        126
+      ],
+      [
+        64,
+        249,
+        38
+      ],
+      [
+        43,
+        14,
+        303
+      ]
+    ],
+    "TF-IDF + SVM": [
+      [
+        376,
+        105,
+        105
+      ],
+      [
+        91,
+        224,
+        36
+      ],
+      [
+        71,
+        14,
+        275
+      ]
+    ],
+    "TF-IDF + random forest": [
+      [
+        372,
+        88,
+        126
+      ],
+      [
+        117,
+        206,
+        28
+      ],
+      [
+        64,
+        14,
+        282
+      ]
+    ],
+    "MiniLM + logistic regression": [
+      [
+        267,
+        155,
+        164
+      ],
+      [
+        73,
+        210,
+        68
+      ],
+      [
+        59,
+        76,
+        225
+      ]
+    ],
+    "MiniLM + cosine similarity": [
+      [
+        389,
+        137,
+        60
+      ],
+      [
+        189,
+        91,
+        71
+      ],
+      [
+        176,
+        110,
+        74
+      ]
+    ]
+  }
+}

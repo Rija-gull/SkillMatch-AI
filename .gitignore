@@ -1,0 +1,25 @@
+# Local Python files
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# Local tooling and secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Raw source data is not required by the deployed app and must stay private
+data/
+
+# Local UI review captures
+frontend-*.png
+form-check.png
+streamlit-check.png
+.chrome-streamlit-check/
+.streamlit_resume.pdf
+
